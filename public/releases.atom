@@ -5,11 +5,31 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-11-30T00:15:26.489302+00:00</updated>
+  <updated>2026-11-30T06:12:53.592556+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:libcustomicons:2026-11-30</id>
+    <title>LibCustomIcons updated: 2026-11-23 → 2026-11-30</title>
+    <link href="https://github.com/m00nyONE/LibCustomIcons" rel="alternate"/>
+    <updated>2026-11-30T06:12:53.592556+00:00</updated>
+    <summary>LibCustomIcons has been updated from version 2026-11-23 to 2026-11-30.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
+  <entry>
+    <id>urn:eso-addon-index:libcustomnames:2026-11-30</id>
+    <title>LibCustomNames updated: 2026-11-23 → 2026-11-30</title>
+    <link href="https://github.com/m00nyONE/LibCustomNames" rel="alternate"/>
+    <updated>2026-11-30T06:12:53.592556+00:00</updated>
+    <summary>LibCustomNames has been updated from version 2026-11-23 to 2026-11-30.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:libcustommenu:67004d9</id>
     <title>LibCustomMenu updated: 709b839 → 67004d9</title>
@@ -986,26 +1006,6 @@
     <link href="https://github.com/m00nyONE/LibCustomIcons" rel="alternate"/>
     <updated>2026-09-14T00:24:45.822901+00:00</updated>
     <summary>LibCustomIcons has been updated from version 2026-09-06 to 2026-09-14.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:libcustomnames:2026-09-14</id>
-    <title>LibCustomNames updated: 2026-09-06 → 2026-09-14</title>
-    <link href="https://github.com/m00nyONE/LibCustomNames" rel="alternate"/>
-    <updated>2026-09-14T00:24:45.822901+00:00</updated>
-    <summary>LibCustomNames has been updated from version 2026-09-06 to 2026-09-14.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:crutchalerts:4efa268</id>
-    <title>CrutchAlerts updated: cae9dbc → 4efa268</title>
-    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
-    <updated>2026-09-13T12:11:19.788938+00:00</updated>
-    <summary>CrutchAlerts has been updated from version cae9dbc to 4efa268.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>
