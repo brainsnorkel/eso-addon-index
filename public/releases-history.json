@@ -1,7 +1,16 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-01T00:19:02.628886+00:00",
+  "generated_at": "2026-12-01T06:12:26.749160+00:00",
   "events": [
+    {
+      "slug": "crutchalerts",
+      "name": "CrutchAlerts",
+      "url": "https://github.com/Kyzderp/CrutchAlerts",
+      "old_version": "9c84add",
+      "new_version": "e9aaad9",
+      "published_at": "2026-11-30T22:17:46Z",
+      "detected_at": "2026-12-01T06:12:26.749160+00:00"
+    },
     {
       "slug": "libcustomicons",
       "name": "LibCustomIcons",
@@ -892,15 +901,6 @@
       "new_version": "3d9002f",
       "published_at": "2026-09-15T07:55:34Z",
       "detected_at": "2026-09-15T12:12:02.582546+00:00"
-    },
-    {
-      "slug": "libcustomicons",
-      "name": "LibCustomIcons",
-      "url": "https://github.com/m00nyONE/LibCustomIcons",
-      "old_version": "2026-09-06",
-      "new_version": "2026-09-14",
-      "published_at": "2026-09-14T00:11:31Z",
-      "detected_at": "2026-09-14T00:24:45.822901+00:00"
     }
   ]
 }
