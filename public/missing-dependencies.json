@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-01T18:10:04.868478+00:00",
+  "generated_at": "2026-12-02T00:17:36.499667+00:00",
   "description": "Dependencies referenced by addons but not available in the index",
   "missing_count": 0,
   "missing_dependencies": []
