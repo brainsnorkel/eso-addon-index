@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "42fefd7",
+      "version": "380b390",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-02T08:44:55Z",
-      "release_notes": "Maybe fix DSR nonHM brands",
-      "commit_sha": "42fefd7f54c8b7d4b8fcd96657d63624f74565e9",
-      "commit_date": "2026-12-02T08:44:55Z",
-      "commit_message": "Maybe fix DSR nonHM brands"
+      "published_at": "2026-12-04T03:22:54Z",
+      "release_notes": "Experiment V2",
+      "commit_sha": "380b3908eb89f33347116d4022a1765cb5d4b63a",
+      "commit_date": "2026-12-04T03:22:54Z",
+      "commit_message": "Experiment V2"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -324,6 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-04T00:18:06.920181+00:00",
-  "updates": []
+  "last_checked": "2026-12-04T06:09:15.454411+00:00",
+  "updates": [
+    {
+      "slug": "crutchalerts",
+      "old_version": "42fefd7",
+      "new_version": "380b390",
+      "repo": "Kyzderp/CrutchAlerts",
+      "commit_message": "Experiment V2"
+    }
+  ]
 }

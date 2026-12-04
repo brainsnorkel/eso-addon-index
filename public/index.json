@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-04T00:18:07.076614+00:00",
+  "generated_at": "2026-12-04T06:09:15.599734+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "42fefd7",
+        "version": "380b390",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-02T08:44:55Z",
-        "commit_sha": "42fefd7f54c8b7d4b8fcd96657d63624f74565e9",
-        "commit_date": "2026-12-02T08:44:55Z",
-        "commit_message": "Maybe fix DSR nonHM brands"
+        "published_at": "2026-12-04T03:22:54Z",
+        "commit_sha": "380b3908eb89f33347116d4022a1765cb5d4b63a",
+        "commit_date": "2026-12-04T03:22:54Z",
+        "commit_message": "Experiment V2"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "Maybe fix DSR nonHM brands"
+        "commit_message": "Experiment V2"
       },
-      "last_updated": "2026-12-02T08:44:55Z"
+      "last_updated": "2026-12-04T03:22:54Z"
     },
     {
       "slug": "elmsmarkers",

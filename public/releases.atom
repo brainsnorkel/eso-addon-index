@@ -5,11 +5,21 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-12-04T00:18:07.076614+00:00</updated>
+  <updated>2026-12-04T06:09:15.599734+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:crutchalerts:380b390</id>
+    <title>CrutchAlerts updated: 42fefd7 → 380b390</title>
+    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
+    <updated>2026-12-04T06:09:15.599734+00:00</updated>
+    <summary>CrutchAlerts has been updated from version 42fefd7 to 380b390.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:crutchalerts:42fefd7</id>
     <title>CrutchAlerts updated: e9aaad9 → 42fefd7</title>
@@ -996,16 +1006,6 @@
     <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
     <updated>2026-09-17T06:15:07.950386+00:00</updated>
     <summary>CrutchAlerts has been updated from version 15f8e56 to 1efa1aa.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:crutchalerts:15f8e56</id>
-    <title>CrutchAlerts updated: 3d9002f → 15f8e56</title>
-    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
-    <updated>2026-09-16T06:14:46.813855+00:00</updated>
-    <summary>CrutchAlerts has been updated from version 3d9002f to 15f8e56.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>
