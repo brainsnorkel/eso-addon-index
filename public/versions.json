@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "380b390",
+      "version": "9497073",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-04T03:22:54Z",
-      "release_notes": "Experiment V2",
-      "commit_sha": "380b3908eb89f33347116d4022a1765cb5d4b63a",
-      "commit_date": "2026-12-04T03:22:54Z",
-      "commit_message": "Experiment V2"
+      "published_at": "2026-12-04T06:44:42Z",
+      "release_notes": "Fix bus code",
+      "commit_sha": "949707343af8849e84b229d3c09e0db54399691f",
+      "commit_date": "2026-12-04T06:44:42Z",
+      "commit_message": "Fix bus code"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -324,14 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-04T06:09:15.454411+00:00",
+  "last_checked": "2026-12-04T12:07:41.254714+00:00",
   "updates": [
     {
       "slug": "crutchalerts",
-      "old_version": "42fefd7",
-      "new_version": "380b390",
+      "old_version": "380b390",
+      "new_version": "9497073",
       "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Experiment V2"
+      "commit_message": "Fix bus code"
     }
   ]
 }

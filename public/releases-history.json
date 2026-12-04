@@ -1,7 +1,16 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-04T06:09:15.599734+00:00",
+  "generated_at": "2026-12-04T12:07:41.364617+00:00",
   "events": [
+    {
+      "slug": "crutchalerts",
+      "name": "CrutchAlerts",
+      "url": "https://github.com/Kyzderp/CrutchAlerts",
+      "old_version": "380b390",
+      "new_version": "9497073",
+      "published_at": "2026-12-04T06:44:42Z",
+      "detected_at": "2026-12-04T12:07:41.364617+00:00"
+    },
     {
       "slug": "crutchalerts",
       "name": "CrutchAlerts",
@@ -891,15 +900,6 @@
       "old_version": "7b17572",
       "new_version": "ab3896c",
       "published_at": "2026-08-14T00:54:41Z",
-      "detected_at": "2026-09-17T06:15:07.950386+00:00"
-    },
-    {
-      "slug": "crutchalerts",
-      "name": "CrutchAlerts",
-      "url": "https://github.com/Kyzderp/CrutchAlerts",
-      "old_version": "15f8e56",
-      "new_version": "1efa1aa",
-      "published_at": "2026-09-17T02:50:54Z",
       "detected_at": "2026-09-17T06:15:07.950386+00:00"
     }
   ]

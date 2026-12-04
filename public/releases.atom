@@ -5,11 +5,21 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-12-04T06:09:15.599734+00:00</updated>
+  <updated>2026-12-04T12:07:41.364617+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:crutchalerts:9497073</id>
+    <title>CrutchAlerts updated: 380b390 → 9497073</title>
+    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
+    <updated>2026-12-04T12:07:41.364617+00:00</updated>
+    <summary>CrutchAlerts has been updated from version 380b390 to 9497073.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:crutchalerts:380b390</id>
     <title>CrutchAlerts updated: 42fefd7 → 380b390</title>
@@ -996,16 +1006,6 @@
     <link href="https://github.com/Shadowfen/BugCatcher" rel="alternate"/>
     <updated>2026-09-17T06:15:07.950386+00:00</updated>
     <summary>BugCatcher has been updated from version 7b17572 to ab3896c.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:crutchalerts:1efa1aa</id>
-    <title>CrutchAlerts updated: 15f8e56 → 1efa1aa</title>
-    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
-    <updated>2026-09-17T06:15:07.950386+00:00</updated>
-    <summary>CrutchAlerts has been updated from version 15f8e56 to 1efa1aa.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>
