@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-04T12:07:41.254714+00:00",
-  "updates": [
-    {
-      "slug": "crutchalerts",
-      "old_version": "380b390",
-      "new_version": "9497073",
-      "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Fix bus code"
-    }
-  ]
+  "last_checked": "2026-12-04T18:06:47.136519+00:00",
+  "updates": []
 }
