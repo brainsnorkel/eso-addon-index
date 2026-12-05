@@ -1,13 +1,13 @@
 {
   "versions": {
     "actiondurationreminder": {
-      "version": "db0c425",
+      "version": "0d7de3b",
       "download_url": "https://github.com/cloudor126/lua-eso-addon-adr/archive/refs/heads/master.zip",
-      "published_at": "2026-11-10T02:25:39Z",
-      "release_notes": "3.172: changelog + AGENTS.md lessons from the Mini Row session",
-      "commit_sha": "db0c4251f5d1866f6783cee860cd031932fd016b",
-      "commit_date": "2026-11-10T02:25:39Z",
-      "commit_message": "3.172: changelog + AGENTS.md lessons from the Mini Row session"
+      "published_at": "2026-12-05T02:07:50Z",
+      "release_notes": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup",
+      "commit_sha": "0d7de3bb3ffa975d04a9b2aeb6fd31d488efa563",
+      "commit_date": "2026-12-05T02:07:50Z",
+      "commit_message": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup"
     },
     "aui": {
       "version": "0d479bf",
@@ -324,6 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-05T00:14:04.938314+00:00",
-  "updates": []
+  "last_checked": "2026-12-05T06:08:39.833909+00:00",
+  "updates": [
+    {
+      "slug": "actiondurationreminder",
+      "old_version": "db0c425",
+      "new_version": "0d7de3b",
+      "repo": "cloudor126/lua-eso-addon-adr",
+      "commit_message": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup"
+    }
+  ]
 }

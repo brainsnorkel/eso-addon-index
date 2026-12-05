@@ -5,11 +5,21 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-12-05T00:14:05.111239+00:00</updated>
+  <updated>2026-12-05T06:08:39.984829+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:actiondurationreminder:0d7de3b</id>
+    <title>Action Duration Reminder updated: db0c425 → 0d7de3b</title>
+    <link href="https://github.com/cloudor126/lua-eso-addon-adr" rel="alternate"/>
+    <updated>2026-12-05T06:08:39.984829+00:00</updated>
+    <summary>Action Duration Reminder has been updated from version db0c425 to 0d7de3b.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:crutchalerts:9497073</id>
     <title>CrutchAlerts updated: 380b390 → 9497073</title>
@@ -996,16 +1006,6 @@
     <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
     <updated>2026-09-18T06:14:43.647028+00:00</updated>
     <summary>CrutchAlerts has been updated from version 1efa1aa to 5e1858e.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:bugcatcher:ab3896c</id>
-    <title>BugCatcher updated: 7b17572 → ab3896c</title>
-    <link href="https://github.com/Shadowfen/BugCatcher" rel="alternate"/>
-    <updated>2026-09-17T06:15:07.950386+00:00</updated>
-    <summary>BugCatcher has been updated from version 7b17572 to ab3896c.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>

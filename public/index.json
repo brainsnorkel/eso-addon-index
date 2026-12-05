@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-05T00:14:05.111239+00:00",
+  "generated_at": "2026-12-05T06:08:39.984829+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -48,12 +48,12 @@
         ]
       },
       "latest_release": {
-        "version": "db0c425",
+        "version": "0d7de3b",
         "download_url": "https://github.com/cloudor126/lua-eso-addon-adr/archive/refs/heads/master.zip",
-        "published_at": "2026-11-10T02:25:39Z",
-        "commit_sha": "db0c4251f5d1866f6783cee860cd031932fd016b",
-        "commit_date": "2026-11-10T02:25:39Z",
-        "commit_message": "3.172: changelog + AGENTS.md lessons from the Mini Row session"
+        "published_at": "2026-12-05T02:07:50Z",
+        "commit_sha": "0d7de3bb3ffa975d04a9b2aeb6fd31d488efa563",
+        "commit_date": "2026-12-05T02:07:50Z",
+        "commit_message": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup"
       },
       "download_sources": [
         {
@@ -72,9 +72,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "3.172: changelog + AGENTS.md lessons from the Mini Row session"
+        "commit_message": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup"
       },
-      "last_updated": "2026-11-10T02:25:39Z"
+      "last_updated": "2026-12-05T02:07:50Z"
     },
     {
       "slug": "aui",
