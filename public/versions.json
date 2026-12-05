@@ -1,13 +1,13 @@
 {
   "versions": {
     "actiondurationreminder": {
-      "version": "0d7de3b",
+      "version": "15de771",
       "download_url": "https://github.com/cloudor126/lua-eso-addon-adr/archive/refs/heads/master.zip",
-      "published_at": "2026-12-05T02:07:50Z",
-      "release_notes": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup",
-      "commit_sha": "0d7de3bb3ffa975d04a9b2aeb6fd31d488efa563",
-      "commit_date": "2026-12-05T02:07:50Z",
-      "commit_message": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup"
+      "published_at": "2026-12-05T15:04:56Z",
+      "release_notes": "3.177 changelog: new features ordered by visual impact",
+      "commit_sha": "15de7713e0b66cff641fcfa2c8bf37316d15c4ff",
+      "commit_date": "2026-12-05T15:04:56Z",
+      "commit_message": "3.177 changelog: new features ordered by visual impact"
     },
     "aui": {
       "version": "0d479bf",
@@ -324,6 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-05T12:07:15.943910+00:00",
-  "updates": []
+  "last_checked": "2026-12-05T18:05:31.205252+00:00",
+  "updates": [
+    {
+      "slug": "actiondurationreminder",
+      "old_version": "0d7de3b",
+      "new_version": "15de771",
+      "repo": "cloudor126/lua-eso-addon-adr",
+      "commit_message": "3.177 changelog: new features ordered by visual impact"
+    }
+  ]
 }

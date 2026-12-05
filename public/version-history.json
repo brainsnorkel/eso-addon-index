@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-05T12:07:16.084545+00:00",
+  "generated_at": "2026-12-05T18:05:31.335822+00:00",
   "description": "Version history for all addons in the index",
   "addons": {
     "aui": [
@@ -3270,6 +3270,12 @@
       }
     ],
     "actiondurationreminder": [
+      {
+        "version": "15de771",
+        "published_at": "2026-12-05T15:04:56Z",
+        "detected_at": "2026-12-05T18:05:31.335822+00:00",
+        "commit_sha": "15de7713e0b66cff641fcfa2c8bf37316d15c4ff"
+      },
       {
         "version": "0d7de3b",
         "published_at": "2026-12-05T02:07:50Z",

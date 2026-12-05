@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-05T12:07:16.084545+00:00",
+  "generated_at": "2026-12-05T18:05:31.335822+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -48,12 +48,12 @@
         ]
       },
       "latest_release": {
-        "version": "0d7de3b",
+        "version": "15de771",
         "download_url": "https://github.com/cloudor126/lua-eso-addon-adr/archive/refs/heads/master.zip",
-        "published_at": "2026-12-05T02:07:50Z",
-        "commit_sha": "0d7de3bb3ffa975d04a9b2aeb6fd31d488efa563",
-        "commit_date": "2026-12-05T02:07:50Z",
-        "commit_message": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup"
+        "published_at": "2026-12-05T15:04:56Z",
+        "commit_sha": "15de7713e0b66cff641fcfa2c8bf37316d15c4ff",
+        "commit_date": "2026-12-05T15:04:56Z",
+        "commit_message": "3.177 changelog: new features ordered by visual impact"
       },
       "download_sources": [
         {
@@ -72,9 +72,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup"
+        "commit_message": "3.177 changelog: new features ordered by visual impact"
       },
-      "last_updated": "2026-12-05T02:07:50Z"
+      "last_updated": "2026-12-05T15:04:56Z"
     },
     {
       "slug": "aui",
