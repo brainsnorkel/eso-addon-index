@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-05T06:08:39.833909+00:00",
-  "updates": [
-    {
-      "slug": "actiondurationreminder",
-      "old_version": "db0c425",
-      "new_version": "0d7de3b",
-      "repo": "cloudor126/lua-eso-addon-adr",
-      "commit_message": "3.174-3.176: channel-fade hand-off, adaptive line placement, pcall cleanup"
-    }
-  ]
+  "last_checked": "2026-12-05T12:07:15.943910+00:00",
+  "updates": []
 }
