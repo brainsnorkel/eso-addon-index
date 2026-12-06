@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-05T18:05:31.205252+00:00",
-  "updates": [
-    {
-      "slug": "actiondurationreminder",
-      "old_version": "0d7de3b",
-      "new_version": "15de771",
-      "repo": "cloudor126/lua-eso-addon-adr",
-      "commit_message": "3.177 changelog: new features ordered by visual impact"
-    }
-  ]
+  "last_checked": "2026-12-06T00:14:31.022500+00:00",
+  "updates": []
 }
