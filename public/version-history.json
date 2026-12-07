@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-07T00:14:27.105141+00:00",
+  "generated_at": "2026-12-07T06:13:21.084538+00:00",
   "description": "Version history for all addons in the index",
   "addons": {
     "aui": [
@@ -1607,6 +1607,12 @@
     ],
     "libcustomicons": [
       {
+        "version": "2026-12-07",
+        "published_at": "2026-12-07T03:29:14Z",
+        "detected_at": "2026-12-07T06:13:21.084538+00:00",
+        "commit_sha": "24a512649e7554f52d5c56d99b93e8dcd6cd642f"
+      },
+      {
         "version": "2026-11-30",
         "published_at": "2026-11-30T03:25:40Z",
         "detected_at": "2026-11-30T06:12:53.592556+00:00",
@@ -2204,6 +2210,12 @@
       }
     ],
     "libcustomnames": [
+      {
+        "version": "2026-12-07",
+        "published_at": "2026-12-07T03:27:59Z",
+        "detected_at": "2026-12-07T06:13:21.084538+00:00",
+        "commit_sha": "ca486402090315aa6c378cf55371f35f9f40ffec"
+      },
       {
         "version": "2026-11-30",
         "published_at": "2026-11-30T03:25:18Z",

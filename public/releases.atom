@@ -5,11 +5,31 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-12-07T00:14:27.105141+00:00</updated>
+  <updated>2026-12-07T06:13:21.084538+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:libcustomicons:2026-12-07</id>
+    <title>LibCustomIcons updated: 2026-11-30 → 2026-12-07</title>
+    <link href="https://github.com/m00nyONE/LibCustomIcons" rel="alternate"/>
+    <updated>2026-12-07T06:13:21.084538+00:00</updated>
+    <summary>LibCustomIcons has been updated from version 2026-11-30 to 2026-12-07.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
+  <entry>
+    <id>urn:eso-addon-index:libcustomnames:2026-12-07</id>
+    <title>LibCustomNames updated: 2026-11-30 → 2026-12-07</title>
+    <link href="https://github.com/m00nyONE/LibCustomNames" rel="alternate"/>
+    <updated>2026-12-07T06:13:21.084538+00:00</updated>
+    <summary>LibCustomNames has been updated from version 2026-11-30 to 2026-12-07.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:actiondurationreminder:15de771</id>
     <title>Action Duration Reminder updated: 0d7de3b → 15de771</title>
@@ -986,26 +1006,6 @@
     <link href="https://github.com/david-tub/BeamMeUp" rel="alternate"/>
     <updated>2026-09-21T00:24:57.307380+00:00</updated>
     <summary>BeamMeUp has been updated from version 4.0.4.025 to 4.0.5.031.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:libcustomicons:2026-09-21</id>
-    <title>LibCustomIcons updated: 2026-09-14 → 2026-09-21</title>
-    <link href="https://github.com/m00nyONE/LibCustomIcons" rel="alternate"/>
-    <updated>2026-09-21T00:24:57.307380+00:00</updated>
-    <summary>LibCustomIcons has been updated from version 2026-09-14 to 2026-09-21.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:libcustomnames:2026-09-21</id>
-    <title>LibCustomNames updated: 2026-09-14 → 2026-09-21</title>
-    <link href="https://github.com/m00nyONE/LibCustomNames" rel="alternate"/>
-    <updated>2026-09-21T00:24:57.307380+00:00</updated>
-    <summary>LibCustomNames has been updated from version 2026-09-14 to 2026-09-21.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>

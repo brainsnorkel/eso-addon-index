@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-07T00:14:27.105141+00:00",
+  "generated_at": "2026-12-07T06:13:21.084538+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -1789,35 +1789,35 @@
         ]
       },
       "latest_release": {
-        "version": "2026-11-30",
-        "download_url": "https://api.github.com/repos/m00nyONE/LibCustomIcons/zipball/2026-11-30",
-        "published_at": "2026-11-30T03:25:40Z",
-        "commit_sha": "951919c95fb422bec64c5079f62858a2a4ff1a3f"
+        "version": "2026-12-07",
+        "download_url": "https://api.github.com/repos/m00nyONE/LibCustomIcons/zipball/2026-12-07",
+        "published_at": "2026-12-07T03:29:14Z",
+        "commit_sha": "24a512649e7554f52d5c56d99b93e8dcd6cd642f"
       },
       "download_sources": [
         {
           "type": "jsdelivr",
-          "url": "https://cdn.jsdelivr.net/gh/m00nyONE/LibCustomIcons@2026-11-30/",
+          "url": "https://cdn.jsdelivr.net/gh/m00nyONE/LibCustomIcons@2026-12-07/",
           "note": "CDN - serves individual files, no rate limits, CORS-friendly"
         },
         {
           "type": "github_archive",
-          "url": "https://api.github.com/repos/m00nyONE/LibCustomIcons/zipball/2026-11-30",
+          "url": "https://api.github.com/repos/m00nyONE/LibCustomIcons/zipball/2026-12-07",
           "note": "Direct GitHub ZIP archive, subject to rate limits"
         }
       ],
       "version_info": {
         "version_normalized": {
           "major": 2026,
-          "minor": 11,
-          "patch": 30,
+          "minor": 12,
+          "patch": 7,
           "prerelease": null
         },
-        "version_sort_key": 2026011030000,
+        "version_sort_key": 2026012007000,
         "is_prerelease": false,
         "release_channel": "stable"
       },
-      "last_updated": "2026-11-30T03:25:40Z"
+      "last_updated": "2026-12-07T03:29:14Z"
     },
     {
       "slug": "libcustommenu",
@@ -1937,35 +1937,35 @@
         ]
       },
       "latest_release": {
-        "version": "2026-11-30",
-        "download_url": "https://api.github.com/repos/m00nyONE/LibCustomNames/zipball/2026-11-30",
-        "published_at": "2026-11-30T03:25:18Z",
-        "commit_sha": "8bfa1bac17b755a54637dd8cb7257946b7c21a7f"
+        "version": "2026-12-07",
+        "download_url": "https://api.github.com/repos/m00nyONE/LibCustomNames/zipball/2026-12-07",
+        "published_at": "2026-12-07T03:27:59Z",
+        "commit_sha": "ca486402090315aa6c378cf55371f35f9f40ffec"
       },
       "download_sources": [
         {
           "type": "jsdelivr",
-          "url": "https://cdn.jsdelivr.net/gh/m00nyONE/LibCustomNames@2026-11-30/",
+          "url": "https://cdn.jsdelivr.net/gh/m00nyONE/LibCustomNames@2026-12-07/",
           "note": "CDN - serves individual files, no rate limits, CORS-friendly"
         },
         {
           "type": "github_archive",
-          "url": "https://api.github.com/repos/m00nyONE/LibCustomNames/zipball/2026-11-30",
+          "url": "https://api.github.com/repos/m00nyONE/LibCustomNames/zipball/2026-12-07",
           "note": "Direct GitHub ZIP archive, subject to rate limits"
         }
       ],
       "version_info": {
         "version_normalized": {
           "major": 2026,
-          "minor": 11,
-          "patch": 30,
+          "minor": 12,
+          "patch": 7,
           "prerelease": null
         },
-        "version_sort_key": 2026011030000,
+        "version_sort_key": 2026012007000,
         "is_prerelease": false,
         "release_channel": "stable"
       },
-      "last_updated": "2026-11-30T03:25:18Z"
+      "last_updated": "2026-12-07T03:27:59Z"
     },
     {
       "slug": "libdebuglogger",
