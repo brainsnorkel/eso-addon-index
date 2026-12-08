@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-08T06:09:11.299244+00:00",
+  "generated_at": "2026-12-08T12:07:41.454272+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "9497073",
+        "version": "8f67825",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-04T06:44:42Z",
-        "commit_sha": "949707343af8849e84b229d3c09e0db54399691f",
-        "commit_date": "2026-12-04T06:44:42Z",
-        "commit_message": "Fix bus code"
+        "published_at": "2026-12-08T07:21:36Z",
+        "commit_sha": "8f67825c0244ed57de5c35935ef33d8d77361b82",
+        "commit_date": "2026-12-08T07:21:36Z",
+        "commit_message": "Add Icereach damageable lang"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "Fix bus code"
+        "commit_message": "Add Icereach damageable lang"
       },
-      "last_updated": "2026-12-04T06:44:42Z"
+      "last_updated": "2026-12-08T07:21:36Z"
     },
     {
       "slug": "elmsmarkers",

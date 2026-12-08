@@ -5,11 +5,21 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-12-08T06:09:11.299244+00:00</updated>
+  <updated>2026-12-08T12:07:41.454272+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:crutchalerts:8f67825</id>
+    <title>CrutchAlerts updated: 9497073 → 8f67825</title>
+    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
+    <updated>2026-12-08T12:07:41.454272+00:00</updated>
+    <summary>CrutchAlerts has been updated from version 9497073 to 8f67825.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:libcustomicons:2026-12-07</id>
     <title>LibCustomIcons updated: 2026-11-30 → 2026-12-07</title>
@@ -996,16 +1006,6 @@
     <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
     <updated>2026-09-24T06:15:04.324664+00:00</updated>
     <summary>CrutchAlerts has been updated from version 5e1858e to b3ce5bf.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:beammeup:4.0.5.031</id>
-    <title>BeamMeUp updated: 4.0.4.025 → 4.0.5.031</title>
-    <link href="https://github.com/david-tub/BeamMeUp" rel="alternate"/>
-    <updated>2026-09-21T00:24:57.307380+00:00</updated>
-    <summary>BeamMeUp has been updated from version 4.0.4.025 to 4.0.5.031.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>

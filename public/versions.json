@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "9497073",
+      "version": "8f67825",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-04T06:44:42Z",
-      "release_notes": "Fix bus code",
-      "commit_sha": "949707343af8849e84b229d3c09e0db54399691f",
-      "commit_date": "2026-12-04T06:44:42Z",
-      "commit_message": "Fix bus code"
+      "published_at": "2026-12-08T07:21:36Z",
+      "release_notes": "Add Icereach damageable lang",
+      "commit_sha": "8f67825c0244ed57de5c35935ef33d8d77361b82",
+      "commit_date": "2026-12-08T07:21:36Z",
+      "commit_message": "Add Icereach damageable lang"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -324,6 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-08T06:09:11.186509+00:00",
-  "updates": []
+  "last_checked": "2026-12-08T12:07:41.287529+00:00",
+  "updates": [
+    {
+      "slug": "crutchalerts",
+      "old_version": "9497073",
+      "new_version": "8f67825",
+      "repo": "Kyzderp/CrutchAlerts",
+      "commit_message": "Add Icereach damageable lang"
+    }
+  ]
 }
