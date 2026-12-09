@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-09T00:13:55.357175+00:00",
+  "generated_at": "2026-12-09T06:10:36.235241+00:00",
   "description": "Version history for all addons in the index",
   "addons": {
     "aui": [
@@ -174,6 +174,12 @@
       }
     ],
     "crutchalerts": [
+      {
+        "version": "2febeab",
+        "published_at": "2026-12-09T03:54:02Z",
+        "detected_at": "2026-12-09T06:10:36.235241+00:00",
+        "commit_sha": "2febeab4057f5f1560a9c202ca488337e8ef94b4"
+      },
       {
         "version": "8f67825",
         "published_at": "2026-12-08T07:21:36Z",

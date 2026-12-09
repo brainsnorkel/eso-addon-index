@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-09T00:13:55.357175+00:00",
+  "generated_at": "2026-12-09T06:10:36.235241+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "8f67825",
+        "version": "2febeab",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-08T07:21:36Z",
-        "commit_sha": "8f67825c0244ed57de5c35935ef33d8d77361b82",
-        "commit_date": "2026-12-08T07:21:36Z",
-        "commit_message": "Add Icereach damageable lang"
+        "published_at": "2026-12-09T03:54:02Z",
+        "commit_sha": "2febeab4057f5f1560a9c202ca488337e8ef94b4",
+        "commit_date": "2026-12-09T03:54:02Z",
+        "commit_message": "Start adding radial"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "Add Icereach damageable lang"
+        "commit_message": "Start adding radial"
       },
-      "last_updated": "2026-12-08T07:21:36Z"
+      "last_updated": "2026-12-09T03:54:02Z"
     },
     {
       "slug": "elmsmarkers",

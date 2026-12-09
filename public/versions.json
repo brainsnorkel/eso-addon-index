@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "8f67825",
+      "version": "2febeab",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-08T07:21:36Z",
-      "release_notes": "Add Icereach damageable lang",
-      "commit_sha": "8f67825c0244ed57de5c35935ef33d8d77361b82",
-      "commit_date": "2026-12-08T07:21:36Z",
-      "commit_message": "Add Icereach damageable lang"
+      "published_at": "2026-12-09T03:54:02Z",
+      "release_notes": "Start adding radial",
+      "commit_sha": "2febeab4057f5f1560a9c202ca488337e8ef94b4",
+      "commit_date": "2026-12-09T03:54:02Z",
+      "commit_message": "Start adding radial"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -324,6 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-09T00:13:55.201179+00:00",
-  "updates": []
+  "last_checked": "2026-12-09T06:10:36.081779+00:00",
+  "updates": [
+    {
+      "slug": "crutchalerts",
+      "old_version": "8f67825",
+      "new_version": "2febeab",
+      "repo": "Kyzderp/CrutchAlerts",
+      "commit_message": "Start adding radial"
+    }
+  ]
 }
