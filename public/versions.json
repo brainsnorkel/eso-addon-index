@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-09T06:10:36.081779+00:00",
-  "updates": [
-    {
-      "slug": "crutchalerts",
-      "old_version": "8f67825",
-      "new_version": "2febeab",
-      "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Start adding radial"
-    }
-  ]
+  "last_checked": "2026-12-09T12:08:42.810478+00:00",
+  "updates": []
 }
