@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "2febeab",
+      "version": "a80a35c",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-09T03:54:02Z",
-      "release_notes": "Start adding radial",
-      "commit_sha": "2febeab4057f5f1560a9c202ca488337e8ef94b4",
-      "commit_date": "2026-12-09T03:54:02Z",
-      "commit_message": "Start adding radial"
+      "published_at": "2026-12-10T04:01:01Z",
+      "release_notes": "Use radial with meteor",
+      "commit_sha": "a80a35cf1178507c8ee3277b4e44b3333e5fd81d",
+      "commit_date": "2026-12-10T04:01:01Z",
+      "commit_message": "Use radial with meteor"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -324,6 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-10T00:15:32.248056+00:00",
-  "updates": []
+  "last_checked": "2026-12-10T06:11:12.666132+00:00",
+  "updates": [
+    {
+      "slug": "crutchalerts",
+      "old_version": "2febeab",
+      "new_version": "a80a35c",
+      "repo": "Kyzderp/CrutchAlerts",
+      "commit_message": "Use radial with meteor"
+    }
+  ]
 }

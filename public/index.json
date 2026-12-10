@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-10T00:15:32.358640+00:00",
+  "generated_at": "2026-12-10T06:11:12.794822+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "2febeab",
+        "version": "a80a35c",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-09T03:54:02Z",
-        "commit_sha": "2febeab4057f5f1560a9c202ca488337e8ef94b4",
-        "commit_date": "2026-12-09T03:54:02Z",
-        "commit_message": "Start adding radial"
+        "published_at": "2026-12-10T04:01:01Z",
+        "commit_sha": "a80a35cf1178507c8ee3277b4e44b3333e5fd81d",
+        "commit_date": "2026-12-10T04:01:01Z",
+        "commit_message": "Use radial with meteor"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "Start adding radial"
+        "commit_message": "Use radial with meteor"
       },
-      "last_updated": "2026-12-09T03:54:02Z"
+      "last_updated": "2026-12-10T04:01:01Z"
     },
     {
       "slug": "elmsmarkers",

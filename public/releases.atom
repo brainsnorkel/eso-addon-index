@@ -5,11 +5,21 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-12-10T00:15:32.358640+00:00</updated>
+  <updated>2026-12-10T06:11:12.794822+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:crutchalerts:a80a35c</id>
+    <title>CrutchAlerts updated: 2febeab → a80a35c</title>
+    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
+    <updated>2026-12-10T06:11:12.794822+00:00</updated>
+    <summary>CrutchAlerts has been updated from version 2febeab to a80a35c.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:crutchalerts:2febeab</id>
     <title>CrutchAlerts updated: 8f67825 → 2febeab</title>
@@ -996,16 +1006,6 @@
     <link href="https://github.com/calamath/LibMediaProvider" rel="alternate"/>
     <updated>2026-09-28T06:20:32.196409+00:00</updated>
     <summary>LibMediaProvider has been updated from version r37 to r39.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:crutchalerts:4a8680b</id>
-    <title>CrutchAlerts updated: b3ce5bf → 4a8680b</title>
-    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
-    <updated>2026-09-27T12:12:10.615214+00:00</updated>
-    <summary>CrutchAlerts has been updated from version b3ce5bf to 4a8680b.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>
