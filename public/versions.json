@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-10T06:11:12.666132+00:00",
-  "updates": [
-    {
-      "slug": "crutchalerts",
-      "old_version": "2febeab",
-      "new_version": "a80a35c",
-      "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Use radial with meteor"
-    }
-  ]
+  "last_checked": "2026-12-10T12:09:18.135076+00:00",
+  "updates": []
 }
