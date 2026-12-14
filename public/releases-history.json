@@ -1,7 +1,25 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-14T06:14:49.792864+00:00",
+  "generated_at": "2026-12-14T12:09:47.229139+00:00",
   "events": [
+    {
+      "slug": "libcustomicons",
+      "name": "LibCustomIcons",
+      "url": "https://github.com/m00nyONE/LibCustomIcons",
+      "old_version": "2026-12-07",
+      "new_version": "2026-12-14",
+      "published_at": "2026-12-14T09:58:59Z",
+      "detected_at": "2026-12-14T12:09:47.229139+00:00"
+    },
+    {
+      "slug": "libcustomnames",
+      "name": "LibCustomNames",
+      "url": "https://github.com/m00nyONE/LibCustomNames",
+      "old_version": "2026-12-07",
+      "new_version": "2026-12-14",
+      "published_at": "2026-12-14T09:59:04Z",
+      "detected_at": "2026-12-14T12:09:47.229139+00:00"
+    },
     {
       "slug": "crutchalerts",
       "name": "CrutchAlerts",
@@ -882,24 +900,6 @@
       "old_version": "2026-09-21",
       "new_version": "2026-09-28",
       "published_at": "2026-09-28T00:45:17Z",
-      "detected_at": "2026-09-28T06:20:32.196409+00:00"
-    },
-    {
-      "slug": "libcustomnames",
-      "name": "LibCustomNames",
-      "url": "https://github.com/m00nyONE/LibCustomNames",
-      "old_version": "2026-09-21",
-      "new_version": "2026-09-28",
-      "published_at": "2026-09-28T00:44:20Z",
-      "detected_at": "2026-09-28T06:20:32.196409+00:00"
-    },
-    {
-      "slug": "libmediaprovider",
-      "name": "LibMediaProvider",
-      "url": "https://github.com/calamath/LibMediaProvider",
-      "old_version": "r37",
-      "new_version": "r39",
-      "published_at": "2026-09-28T05:39:56Z",
       "detected_at": "2026-09-28T06:20:32.196409+00:00"
     }
   ]
