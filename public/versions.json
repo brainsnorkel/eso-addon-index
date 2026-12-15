@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "a80a35c",
+      "version": "2c2709c",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-10T04:01:01Z",
-      "release_notes": "Use radial with meteor",
-      "commit_sha": "a80a35cf1178507c8ee3277b4e44b3333e5fd81d",
-      "commit_date": "2026-12-10T04:01:01Z",
-      "commit_message": "Use radial with meteor"
+      "published_at": "2026-12-15T08:54:12Z",
+      "release_notes": "Remove radial when meteor dies",
+      "commit_sha": "2c2709c5b9979b3f60e44c2b6fc87e8c1451f09c",
+      "commit_date": "2026-12-15T08:54:12Z",
+      "commit_message": "Remove radial when meteor dies"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -273,10 +273,10 @@
       "commit_sha": "ac9dfe24d490cdfde419b0fed3a3a831169ee796"
     },
     "luiextended": {
-      "version": "v7.2.8.1",
-      "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.1",
-      "published_at": "2026-11-08T19:54:54Z",
-      "release_notes": "### Fixed\r\n\r\n- Chat Announcements: Improving an item at a crafting station no longer says you failed to upgrade the tempering materials when the upgrade succeeded. Materials you spend print as used. If the upgrade fails, chat says you failed to upgrade that item. Equipping gear while the improvement tab is still open no longer prints upgrade or failed upgrade lines for that gear. PC and console.\r\n\r\n\r\n## What's Changed\r\n* 7.2.8.1 by @DakJaniels in https://github.com/DakJaniels/LuiExtended/pull/48"
+      "version": "v7.2.8.3",
+      "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.3",
+      "published_at": "2026-12-15T09:23:56Z",
+      "release_notes": "## Version 7.2.8.3\r\n\r\n### New\r\n\r\n- Chat Announcements: Imperial Fragments print when they are rewarded or spent, including promotional event rewards. **Display Imperial Fragment Changes** is on by default, with the same color, name, total suffix, and total message options as other currencies. PC and console.\r\n- Unit Frames: **Player - Display Veterancy Rank Points Bar**, under Custom Unit Frames (Player & Target). Off by default. While a Veterancy season is active and you are in a Veterancy zone"
     },
     "m0rmarkers": {
       "version": "v2.2.3",
@@ -324,6 +324,20 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-15T06:10:38.717161+00:00",
-  "updates": []
+  "last_checked": "2026-12-15T12:08:28.007275+00:00",
+  "updates": [
+    {
+      "slug": "crutchalerts",
+      "old_version": "a80a35c",
+      "new_version": "2c2709c",
+      "repo": "Kyzderp/CrutchAlerts",
+      "commit_message": "Remove radial when meteor dies"
+    },
+    {
+      "slug": "luiextended",
+      "old_version": "v7.2.8.1",
+      "new_version": "v7.2.8.3",
+      "repo": "DakJaniels/LuiExtended"
+    }
+  ]
 }

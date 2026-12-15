@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-15T06:10:38.847373+00:00",
+  "generated_at": "2026-12-15T12:08:28.185331+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "a80a35c",
+        "version": "2c2709c",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-10T04:01:01Z",
-        "commit_sha": "a80a35cf1178507c8ee3277b4e44b3333e5fd81d",
-        "commit_date": "2026-12-10T04:01:01Z",
-        "commit_message": "Use radial with meteor"
+        "published_at": "2026-12-15T08:54:12Z",
+        "commit_sha": "2c2709c5b9979b3f60e44c2b6fc87e8c1451f09c",
+        "commit_date": "2026-12-15T08:54:12Z",
+        "commit_message": "Remove radial when meteor dies"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "Use radial with meteor"
+        "commit_message": "Remove radial when meteor dies"
       },
-      "last_updated": "2026-12-10T04:01:01Z"
+      "last_updated": "2026-12-15T08:54:12Z"
     },
     {
       "slug": "elmsmarkers",
@@ -2680,20 +2680,20 @@
         ]
       },
       "latest_release": {
-        "version": "v7.2.8.1",
-        "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.1",
-        "published_at": "2026-11-08T19:54:54Z",
-        "commit_sha": "be6e1c93674081506ebe5367e77363d4b2ff26db"
+        "version": "v7.2.8.3",
+        "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.3",
+        "published_at": "2026-12-15T09:23:56Z",
+        "commit_sha": "01f5219f08f10b7204dbf0bf27214b03ecd689b5"
       },
       "download_sources": [
         {
           "type": "jsdelivr",
-          "url": "https://cdn.jsdelivr.net/gh/DakJaniels/LuiExtended@v7.2.8.1/LuiExtended/",
+          "url": "https://cdn.jsdelivr.net/gh/DakJaniels/LuiExtended@v7.2.8.3/LuiExtended/",
           "note": "CDN - serves individual files, no rate limits, CORS-friendly"
         },
         {
           "type": "github_archive",
-          "url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.1",
+          "url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.3",
           "note": "Direct GitHub ZIP archive, subject to rate limits"
         }
       ],
@@ -2708,7 +2708,7 @@
         "is_prerelease": false,
         "release_channel": "stable"
       },
-      "last_updated": "2026-11-08T19:54:54Z"
+      "last_updated": "2026-12-15T09:23:56Z"
     },
     {
       "slug": "m0rmarkers",

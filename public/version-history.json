@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-15T06:10:38.847373+00:00",
+  "generated_at": "2026-12-15T12:08:28.185331+00:00",
   "description": "Version history for all addons in the index",
   "addons": {
     "aui": [
@@ -174,6 +174,12 @@
       }
     ],
     "crutchalerts": [
+      {
+        "version": "2c2709c",
+        "published_at": "2026-12-15T08:54:12Z",
+        "detected_at": "2026-12-15T12:08:28.185331+00:00",
+        "commit_sha": "2c2709c5b9979b3f60e44c2b6fc87e8c1451f09c"
+      },
       {
         "version": "a80a35c",
         "published_at": "2026-12-10T04:01:01Z",
@@ -2708,6 +2714,12 @@
       }
     ],
     "luiextended": [
+      {
+        "version": "v7.2.8.3",
+        "published_at": "2026-12-15T09:23:56Z",
+        "detected_at": "2026-12-15T12:08:28.185331+00:00",
+        "commit_sha": "01f5219f08f10b7204dbf0bf27214b03ecd689b5"
+      },
       {
         "version": "v7.2.8.1",
         "published_at": "2026-11-08T19:54:54Z",

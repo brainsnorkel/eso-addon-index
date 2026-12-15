@@ -1,7 +1,25 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-15T06:10:38.847373+00:00",
+  "generated_at": "2026-12-15T12:08:28.185331+00:00",
   "events": [
+    {
+      "slug": "crutchalerts",
+      "name": "CrutchAlerts",
+      "url": "https://github.com/Kyzderp/CrutchAlerts",
+      "old_version": "a80a35c",
+      "new_version": "2c2709c",
+      "published_at": "2026-12-15T08:54:12Z",
+      "detected_at": "2026-12-15T12:08:28.185331+00:00"
+    },
+    {
+      "slug": "luiextended",
+      "name": "LuiExtended",
+      "url": "https://github.com/DakJaniels/LuiExtended",
+      "old_version": "v7.2.8.1",
+      "new_version": "v7.2.8.3",
+      "published_at": "2026-12-15T09:23:56Z",
+      "detected_at": "2026-12-15T12:08:28.185331+00:00"
+    },
     {
       "slug": "libcustomicons",
       "name": "LibCustomIcons",
@@ -883,24 +901,6 @@
       "new_version": "1.7.7",
       "published_at": "2026-09-28T16:19:24Z",
       "detected_at": "2026-09-28T18:11:46.023573+00:00"
-    },
-    {
-      "slug": "luiextended",
-      "name": "LuiExtended",
-      "url": "https://github.com/DakJaniels/LuiExtended",
-      "old_version": "v7.2.6.3",
-      "new_version": "v7.2.6.4-u51",
-      "published_at": "2026-09-28T08:21:29Z",
-      "detected_at": "2026-09-28T12:14:41.767601+00:00"
-    },
-    {
-      "slug": "libcustomicons",
-      "name": "LibCustomIcons",
-      "url": "https://github.com/m00nyONE/LibCustomIcons",
-      "old_version": "2026-09-21",
-      "new_version": "2026-09-28",
-      "published_at": "2026-09-28T00:45:17Z",
-      "detected_at": "2026-09-28T06:20:32.196409+00:00"
     }
   ]
 }
