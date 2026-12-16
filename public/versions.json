@@ -273,10 +273,10 @@
       "commit_sha": "ac9dfe24d490cdfde419b0fed3a3a831169ee796"
     },
     "luiextended": {
-      "version": "v7.2.8.3",
-      "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.3",
-      "published_at": "2026-12-15T09:23:56Z",
-      "release_notes": "## Version 7.2.8.3\r\n\r\n### New\r\n\r\n- Chat Announcements: Imperial Fragments print when they are rewarded or spent, including promotional event rewards. **Display Imperial Fragment Changes** is on by default, with the same color, name, total suffix, and total message options as other currencies. PC and console.\r\n- Unit Frames: **Player - Display Veterancy Rank Points Bar**, under Custom Unit Frames (Player & Target). Off by default. While a Veterancy season is active and you are in a Veterancy zone"
+      "version": "v7.2.8.4",
+      "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.4",
+      "published_at": "2026-12-15T19:52:48Z",
+      "release_notes": "## Version 7.2.8.4\r\n\r\n### Fixed\r\n\r\n- Buffs & Debuffs: Opening the character sheet no longer errors when Buffs & Debuffs is turned off. Hovering an active effect there no longer errors either. PC and console.\r\n\r\n## What's Changed\r\n* 7.2.8.4 by @DakJaniels in https://github.com/DakJaniels/LuiExtended/pull/485\r\n\r\n\r\n**Full Changelog**: https://github.com/DakJaniels/LuiExtended/compare/v7.2.8.3...v7.2.8.4\r\n\r\n"
     },
     "m0rmarkers": {
       "version": "v2.2.3",
@@ -324,6 +324,13 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-15T18:08:06.995648+00:00",
-  "updates": []
+  "last_checked": "2026-12-16T00:15:21.641496+00:00",
+  "updates": [
+    {
+      "slug": "luiextended",
+      "old_version": "v7.2.8.3",
+      "new_version": "v7.2.8.4",
+      "repo": "DakJaniels/LuiExtended"
+    }
+  ]
 }
