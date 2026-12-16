@@ -5,11 +5,21 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-12-16T00:15:21.768573+00:00</updated>
+  <updated>2026-12-16T06:07:43.419858+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:crutchalerts:0e9b457</id>
+    <title>CrutchAlerts updated: 2c2709c → 0e9b457</title>
+    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
+    <updated>2026-12-16T06:07:43.419858+00:00</updated>
+    <summary>CrutchAlerts has been updated from version 2c2709c to 0e9b457.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:luiextended:v7.2.8.4</id>
     <title>LuiExtended updated: v7.2.8.3 → v7.2.8.4</title>
@@ -996,16 +1006,6 @@
     <link href="https://github.com/Baertram/pChat" rel="alternate"/>
     <updated>2026-09-29T18:11:40.989988+00:00</updated>
     <summary>pChat has been updated from version 3a433e3 to b40a508.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:luiextended:v7.2.6.6</id>
-    <title>LuiExtended updated: v7.2.6.4-u51 → v7.2.6.6</title>
-    <link href="https://github.com/DakJaniels/LuiExtended" rel="alternate"/>
-    <updated>2026-09-29T06:15:07.035722+00:00</updated>
-    <summary>LuiExtended has been updated from version v7.2.6.4-u51 to v7.2.6.6.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>

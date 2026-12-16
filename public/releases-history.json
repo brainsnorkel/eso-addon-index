@@ -1,7 +1,16 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-16T00:15:21.768573+00:00",
+  "generated_at": "2026-12-16T06:07:43.419858+00:00",
   "events": [
+    {
+      "slug": "crutchalerts",
+      "name": "CrutchAlerts",
+      "url": "https://github.com/Kyzderp/CrutchAlerts",
+      "old_version": "2c2709c",
+      "new_version": "0e9b457",
+      "published_at": "2026-12-16T03:45:15Z",
+      "detected_at": "2026-12-16T06:07:43.419858+00:00"
+    },
     {
       "slug": "luiextended",
       "name": "LuiExtended",
@@ -892,15 +901,6 @@
       "new_version": "b40a508",
       "published_at": "2026-09-29T16:37:08Z",
       "detected_at": "2026-09-29T18:11:40.989988+00:00"
-    },
-    {
-      "slug": "luiextended",
-      "name": "LuiExtended",
-      "url": "https://github.com/DakJaniels/LuiExtended",
-      "old_version": "v7.2.6.4-u51",
-      "new_version": "v7.2.6.6",
-      "published_at": "2026-09-29T02:59:58Z",
-      "detected_at": "2026-09-29T06:15:07.035722+00:00"
     }
   ]
 }

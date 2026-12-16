@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "2c2709c",
+      "version": "0e9b457",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-15T08:54:12Z",
-      "release_notes": "Remove radial when meteor dies",
-      "commit_sha": "2c2709c5b9979b3f60e44c2b6fc87e8c1451f09c",
-      "commit_date": "2026-12-15T08:54:12Z",
-      "commit_message": "Remove radial when meteor dies"
+      "published_at": "2026-12-16T03:45:15Z",
+      "release_notes": "Add more meteor colors and fix potion icon setting application",
+      "commit_sha": "0e9b457759cf1e6e1f34e6ac7a8c0df7038ac81d",
+      "commit_date": "2026-12-16T03:45:15Z",
+      "commit_message": "Add more meteor colors and fix potion icon setting application"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -324,13 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-16T00:15:21.641496+00:00",
+  "last_checked": "2026-12-16T06:07:43.244022+00:00",
   "updates": [
     {
-      "slug": "luiextended",
-      "old_version": "v7.2.8.3",
-      "new_version": "v7.2.8.4",
-      "repo": "DakJaniels/LuiExtended"
+      "slug": "crutchalerts",
+      "old_version": "2c2709c",
+      "new_version": "0e9b457",
+      "repo": "Kyzderp/CrutchAlerts",
+      "commit_message": "Add more meteor colors and fix potion icon setting application"
     }
   ]
 }

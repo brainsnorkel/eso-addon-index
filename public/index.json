@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-16T00:15:21.768573+00:00",
+  "generated_at": "2026-12-16T06:07:43.419858+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "2c2709c",
+        "version": "0e9b457",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-15T08:54:12Z",
-        "commit_sha": "2c2709c5b9979b3f60e44c2b6fc87e8c1451f09c",
-        "commit_date": "2026-12-15T08:54:12Z",
-        "commit_message": "Remove radial when meteor dies"
+        "published_at": "2026-12-16T03:45:15Z",
+        "commit_sha": "0e9b457759cf1e6e1f34e6ac7a8c0df7038ac81d",
+        "commit_date": "2026-12-16T03:45:15Z",
+        "commit_message": "Add more meteor colors and fix potion icon setting application"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "Remove radial when meteor dies"
+        "commit_message": "Add more meteor colors and fix potion icon setting application"
       },
-      "last_updated": "2026-12-15T08:54:12Z"
+      "last_updated": "2026-12-16T03:45:15Z"
     },
     {
       "slug": "elmsmarkers",
