@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-16T06:07:43.244022+00:00",
-  "updates": [
-    {
-      "slug": "crutchalerts",
-      "old_version": "2c2709c",
-      "new_version": "0e9b457",
-      "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Add more meteor colors and fix potion icon setting application"
-    }
-  ]
+  "last_checked": "2026-12-16T12:06:59.459944+00:00",
+  "updates": []
 }
