@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-17T12:05:59.743260+00:00",
-  "updates": [
-    {
-      "slug": "crutchalerts",
-      "old_version": "9fd252c",
-      "new_version": "ea97ccc",
-      "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Ignore interrupts when target is 0"
-    }
-  ]
+  "last_checked": "2026-12-17T18:04:48.309567+00:00",
+  "updates": []
 }
