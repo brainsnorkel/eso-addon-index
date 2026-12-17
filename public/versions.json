@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "9fd252c",
+      "version": "ea97ccc",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-16T17:03:21Z",
-      "release_notes": "Add radial positioning for console",
-      "commit_sha": "9fd252cb433bdc6fba1e51259cd3b0f95746a159",
-      "commit_date": "2026-12-16T17:03:21Z",
-      "commit_message": "Add radial positioning for console"
+      "published_at": "2026-12-17T07:22:45Z",
+      "release_notes": "Ignore interrupts when target is 0",
+      "commit_sha": "ea97ccc8d039f459e3a5fed18192915bedf65b9f",
+      "commit_date": "2026-12-17T07:22:45Z",
+      "commit_message": "Ignore interrupts when target is 0"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -324,14 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-17T06:08:32.661525+00:00",
+  "last_checked": "2026-12-17T12:05:59.743260+00:00",
   "updates": [
     {
       "slug": "crutchalerts",
-      "old_version": "0e9b457",
-      "new_version": "9fd252c",
+      "old_version": "9fd252c",
+      "new_version": "ea97ccc",
       "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Add radial positioning for console"
+      "commit_message": "Ignore interrupts when target is 0"
     }
   ]
 }

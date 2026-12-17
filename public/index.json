@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-17T06:08:32.774345+00:00",
+  "generated_at": "2026-12-17T12:05:59.884584+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "9fd252c",
+        "version": "ea97ccc",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-16T17:03:21Z",
-        "commit_sha": "9fd252cb433bdc6fba1e51259cd3b0f95746a159",
-        "commit_date": "2026-12-16T17:03:21Z",
-        "commit_message": "Add radial positioning for console"
+        "published_at": "2026-12-17T07:22:45Z",
+        "commit_sha": "ea97ccc8d039f459e3a5fed18192915bedf65b9f",
+        "commit_date": "2026-12-17T07:22:45Z",
+        "commit_message": "Ignore interrupts when target is 0"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "Add radial positioning for console"
+        "commit_message": "Ignore interrupts when target is 0"
       },
-      "last_updated": "2026-12-16T17:03:21Z"
+      "last_updated": "2026-12-17T07:22:45Z"
     },
     {
       "slug": "elmsmarkers",
