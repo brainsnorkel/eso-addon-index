@@ -79,13 +79,13 @@
       "commit_sha": "f7bc78d8d7253752e05871af160a7f2e162cd39d"
     },
     "crutchalerts": {
-      "version": "0e9b457",
+      "version": "9fd252c",
       "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-      "published_at": "2026-12-16T03:45:15Z",
-      "release_notes": "Add more meteor colors and fix potion icon setting application",
-      "commit_sha": "0e9b457759cf1e6e1f34e6ac7a8c0df7038ac81d",
-      "commit_date": "2026-12-16T03:45:15Z",
-      "commit_message": "Add more meteor colors and fix potion icon setting application"
+      "published_at": "2026-12-16T17:03:21Z",
+      "release_notes": "Add radial positioning for console",
+      "commit_sha": "9fd252cb433bdc6fba1e51259cd3b0f95746a159",
+      "commit_date": "2026-12-16T17:03:21Z",
+      "commit_message": "Add radial positioning for console"
     },
     "elmsmarkers": {
       "version": "ba64653",
@@ -324,6 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-17T00:11:28.207540+00:00",
-  "updates": []
+  "last_checked": "2026-12-17T06:08:32.661525+00:00",
+  "updates": [
+    {
+      "slug": "crutchalerts",
+      "old_version": "0e9b457",
+      "new_version": "9fd252c",
+      "repo": "Kyzderp/CrutchAlerts",
+      "commit_message": "Add radial positioning for console"
+    }
+  ]
 }
