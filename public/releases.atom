@@ -5,11 +5,21 @@
   <link href="https://xop.co/eso-addon-index/releases.atom" rel="self"/>
   <link href="https://xop.co/eso-addon-index/" rel="alternate"/>
   <id>urn:eso-addon-index:releases</id>
-  <updated>2026-12-19T06:07:19.943144+00:00</updated>
+  <updated>2026-12-19T12:05:54.152046+00:00</updated>
   <author>
     <name>ESO Addon Index</name>
     <uri>https://github.com/brainsnorkel/eso-addon-index</uri>
   </author>
+  <entry>
+    <id>urn:eso-addon-index:libcustommenu:634852e</id>
+    <title>LibCustomMenu updated: 67004d9 → 634852e</title>
+    <link href="https://github.com/votan73/ESO" rel="alternate"/>
+    <updated>2026-12-19T12:05:54.152046+00:00</updated>
+    <summary>LibCustomMenu has been updated from version 67004d9 to 634852e.</summary>
+    <author>
+      <name>ESO Addon Index</name>
+    </author>
+  </entry>
   <entry>
     <id>urn:eso-addon-index:crutchalerts:ea97ccc</id>
     <title>CrutchAlerts updated: 9fd252c → ea97ccc</title>
@@ -996,16 +1006,6 @@
     <link href="https://github.com/DakJaniels/LuiExtended" rel="alternate"/>
     <updated>2026-10-02T00:24:49.563770+00:00</updated>
     <summary>LuiExtended has been updated from version v7.2.6.8 to v7.2.6.9.</summary>
-    <author>
-      <name>ESO Addon Index</name>
-    </author>
-  </entry>
-  <entry>
-    <id>urn:eso-addon-index:crutchalerts:4df9436</id>
-    <title>CrutchAlerts updated: 4a8680b → 4df9436</title>
-    <link href="https://github.com/Kyzderp/CrutchAlerts" rel="alternate"/>
-    <updated>2026-10-01T06:15:52.025651+00:00</updated>
-    <summary>CrutchAlerts has been updated from version 4a8680b to 4df9436.</summary>
     <author>
       <name>ESO Addon Index</name>
     </author>

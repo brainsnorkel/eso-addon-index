@@ -188,13 +188,13 @@
       "release_notes": "## 2026.07.05\n- regular update\n\n"
     },
     "libcustommenu": {
-      "version": "67004d9",
+      "version": "634852e",
       "download_url": "https://github.com/votan73/ESO/archive/refs/heads/master.zip",
-      "published_at": "2026-11-29T12:56:21Z",
-      "release_notes": "version 2.2.2:",
-      "commit_sha": "67004d92ed9525083ce8850b2f05efa11c7221d9",
-      "commit_date": "2026-11-29T12:56:21Z",
-      "commit_message": "version 2.2.2:"
+      "published_at": "2026-12-19T11:29:25Z",
+      "release_notes": "version 2.2.3:",
+      "commit_sha": "634852e3e1d2dd78dbcc8e00e5d22aea5b160678",
+      "commit_date": "2026-12-19T11:29:25Z",
+      "commit_message": "version 2.2.3:"
     },
     "libcustomnames": {
       "version": "2026-12-14",
@@ -324,6 +324,14 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-19T06:07:19.788346+00:00",
-  "updates": []
+  "last_checked": "2026-12-19T12:05:53.990157+00:00",
+  "updates": [
+    {
+      "slug": "libcustommenu",
+      "old_version": "67004d9",
+      "new_version": "634852e",
+      "repo": "votan73/ESO",
+      "commit_message": "version 2.2.3:"
+    }
+  ]
 }

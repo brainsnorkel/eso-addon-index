@@ -1,7 +1,16 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-19T06:07:19.943144+00:00",
+  "generated_at": "2026-12-19T12:05:54.152046+00:00",
   "events": [
+    {
+      "slug": "libcustommenu",
+      "name": "LibCustomMenu",
+      "url": "https://github.com/votan73/ESO",
+      "old_version": "67004d9",
+      "new_version": "634852e",
+      "published_at": "2026-12-19T11:29:25Z",
+      "detected_at": "2026-12-19T12:05:54.152046+00:00"
+    },
     {
       "slug": "crutchalerts",
       "name": "CrutchAlerts",
@@ -892,15 +901,6 @@
       "new_version": "v7.2.6.9",
       "published_at": "2026-10-01T18:47:04Z",
       "detected_at": "2026-10-02T00:24:49.563770+00:00"
-    },
-    {
-      "slug": "crutchalerts",
-      "name": "CrutchAlerts",
-      "url": "https://github.com/Kyzderp/CrutchAlerts",
-      "old_version": "4a8680b",
-      "new_version": "4df9436",
-      "published_at": "2026-09-29T17:27:15Z",
-      "detected_at": "2026-10-01T06:15:52.025651+00:00"
     }
   ]
 }

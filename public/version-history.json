@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-19T06:07:19.943144+00:00",
+  "generated_at": "2026-12-19T12:05:54.152046+00:00",
   "description": "Version history for all addons in the index",
   "addons": {
     "aui": [
@@ -1950,6 +1950,12 @@
       }
     ],
     "libcustommenu": [
+      {
+        "version": "634852e",
+        "published_at": "2026-12-19T11:29:25Z",
+        "detected_at": "2026-12-19T12:05:54.152046+00:00",
+        "commit_sha": "634852e3e1d2dd78dbcc8e00e5d22aea5b160678"
+      },
       {
         "version": "67004d9",
         "published_at": "2026-11-29T12:56:21Z",

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-19T06:07:19.943144+00:00",
+  "generated_at": "2026-12-19T12:05:54.152046+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -1863,12 +1863,12 @@
         ]
       },
       "latest_release": {
-        "version": "67004d9",
+        "version": "634852e",
         "download_url": "https://github.com/votan73/ESO/archive/refs/heads/master.zip",
-        "published_at": "2026-11-29T12:56:21Z",
-        "commit_sha": "67004d92ed9525083ce8850b2f05efa11c7221d9",
-        "commit_date": "2026-11-29T12:56:21Z",
-        "commit_message": "version 2.2.2:"
+        "published_at": "2026-12-19T11:29:25Z",
+        "commit_sha": "634852e3e1d2dd78dbcc8e00e5d22aea5b160678",
+        "commit_date": "2026-12-19T11:29:25Z",
+        "commit_message": "version 2.2.3:"
       },
       "download_sources": [
         {
@@ -1887,9 +1887,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "version 2.2.2:"
+        "commit_message": "version 2.2.3:"
       },
-      "last_updated": "2026-11-29T12:56:21Z"
+      "last_updated": "2026-12-19T11:29:25Z"
     },
     {
       "slug": "libcustomnames",
