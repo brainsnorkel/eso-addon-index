@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-19T12:05:53.990157+00:00",
-  "updates": [
-    {
-      "slug": "libcustommenu",
-      "old_version": "67004d9",
-      "new_version": "634852e",
-      "repo": "votan73/ESO",
-      "commit_message": "version 2.2.3:"
-    }
-  ]
+  "last_checked": "2026-12-19T18:05:24.060087+00:00",
+  "updates": []
 }
