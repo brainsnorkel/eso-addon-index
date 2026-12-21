@@ -324,19 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-21T06:11:05.638995+00:00",
-  "updates": [
-    {
-      "slug": "libcustomicons",
-      "old_version": "2026-12-14",
-      "new_version": "2026-12-21",
-      "repo": "m00nyONE/LibCustomIcons"
-    },
-    {
-      "slug": "libcustomnames",
-      "old_version": "2026-12-14",
-      "new_version": "2026-12-21",
-      "repo": "m00nyONE/LibCustomNames"
-    }
-  ]
+  "last_checked": "2026-12-21T12:07:13.173201+00:00",
+  "updates": []
 }
