@@ -273,10 +273,10 @@
       "commit_sha": "ac9dfe24d490cdfde419b0fed3a3a831169ee796"
     },
     "luiextended": {
-      "version": "v7.2.8.4",
-      "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.4",
-      "published_at": "2026-12-15T19:52:48Z",
-      "release_notes": "## Version 7.2.8.4\r\n\r\n### Fixed\r\n\r\n- Buffs & Debuffs: Opening the character sheet no longer errors when Buffs & Debuffs is turned off. Hovering an active effect there no longer errors either. PC and console.\r\n\r\n## What's Changed\r\n* 7.2.8.4 by @DakJaniels in https://github.com/DakJaniels/LuiExtended/pull/485\r\n\r\n\r\n**Full Changelog**: https://github.com/DakJaniels/LuiExtended/compare/v7.2.8.3...v7.2.8.4\r\n\r\n"
+      "version": "v7.2.8.6",
+      "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.6",
+      "published_at": "2026-12-22T16:04:02Z",
+      "release_notes": "## Version 7.2.8.6\r\n\r\n### Fixed\r\n\r\n- Action Bar: Stamina **Pragmatic Fatecarver** no longer shows the Crux timer and stack count on that slot. The slot tracks the channel, the same as the other Fatecarver morphs. PC and console.\r\n- Action Bar: With **Back Bar - Hide Inactive Slots** on, back bar abilities that still have time left stay visible. Casting Fatecarver no longer hides those timers. PC and console.\r\n\r\n## Version 7.2.8.5\r\n\r\n### Fixed\r\n\r\n- MiniMap: **Show Player Pip** off now hides the p"
     },
     "m0rmarkers": {
       "version": "v2.2.3",
@@ -324,6 +324,13 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-22T12:06:48.443987+00:00",
-  "updates": []
+  "last_checked": "2026-12-22T18:05:55.472012+00:00",
+  "updates": [
+    {
+      "slug": "luiextended",
+      "old_version": "v7.2.8.4",
+      "new_version": "v7.2.8.6",
+      "repo": "DakJaniels/LuiExtended"
+    }
+  ]
 }

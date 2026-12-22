@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-22T12:06:48.560744+00:00",
+  "generated_at": "2026-12-22T18:05:55.635135+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -2680,20 +2680,20 @@
         ]
       },
       "latest_release": {
-        "version": "v7.2.8.4",
-        "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.4",
-        "published_at": "2026-12-15T19:52:48Z",
-        "commit_sha": "68f33107dcb4c8f19dac152573349f95d44597c6"
+        "version": "v7.2.8.6",
+        "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.6",
+        "published_at": "2026-12-22T16:04:02Z",
+        "commit_sha": "cbaf81b821237e32bb74b3ec23f259127282d935"
       },
       "download_sources": [
         {
           "type": "jsdelivr",
-          "url": "https://cdn.jsdelivr.net/gh/DakJaniels/LuiExtended@v7.2.8.4/LuiExtended/",
+          "url": "https://cdn.jsdelivr.net/gh/DakJaniels/LuiExtended@v7.2.8.6/LuiExtended/",
           "note": "CDN - serves individual files, no rate limits, CORS-friendly"
         },
         {
           "type": "github_archive",
-          "url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.4",
+          "url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.6",
           "note": "Direct GitHub ZIP archive, subject to rate limits"
         }
       ],
@@ -2708,7 +2708,7 @@
         "is_prerelease": false,
         "release_channel": "stable"
       },
-      "last_updated": "2026-12-15T19:52:48Z"
+      "last_updated": "2026-12-22T16:04:02Z"
     },
     {
       "slug": "m0rmarkers",
