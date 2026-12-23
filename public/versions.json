@@ -324,13 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-22T18:05:55.472012+00:00",
-  "updates": [
-    {
-      "slug": "luiextended",
-      "old_version": "v7.2.8.4",
-      "new_version": "v7.2.8.6",
-      "repo": "DakJaniels/LuiExtended"
-    }
-  ]
+  "last_checked": "2026-12-23T00:12:22.817498+00:00",
+  "updates": []
 }
