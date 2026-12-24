@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-23T18:05:50.080374+00:00",
+  "generated_at": "2026-12-24T00:12:21.166531+00:00",
   "description": "Version history for all addons in the index",
   "addons": {
     "aui": [
@@ -2750,6 +2750,12 @@
       }
     ],
     "luiextended": [
+      {
+        "version": "v7.2.8.7",
+        "published_at": "2026-12-23T19:00:08Z",
+        "detected_at": "2026-12-24T00:12:21.166531+00:00",
+        "commit_sha": "e6711d2294ff9ea49449b7764084ab67420914bd"
+      },
       {
         "version": "v7.2.8.6",
         "published_at": "2026-12-22T16:04:02Z",

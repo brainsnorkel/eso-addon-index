@@ -273,10 +273,10 @@
       "commit_sha": "ac9dfe24d490cdfde419b0fed3a3a831169ee796"
     },
     "luiextended": {
-      "version": "v7.2.8.6",
-      "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.6",
-      "published_at": "2026-12-22T16:04:02Z",
-      "release_notes": "## Version 7.2.8.6\r\n\r\n### Fixed\r\n\r\n- Action Bar: Stamina **Pragmatic Fatecarver** no longer shows the Crux timer and stack count on that slot. The slot tracks the channel, the same as the other Fatecarver morphs. PC and console.\r\n- Action Bar: With **Back Bar - Hide Inactive Slots** on, back bar abilities that still have time left stay visible. Casting Fatecarver no longer hides those timers. PC and console.\r\n\r\n## Version 7.2.8.5\r\n\r\n### Fixed\r\n\r\n- MiniMap: **Show Player Pip** off now hides the p"
+      "version": "v7.2.8.7",
+      "download_url": "https://api.github.com/repos/DakJaniels/LuiExtended/zipball/v7.2.8.7",
+      "published_at": "2026-12-23T19:00:08Z",
+      "release_notes": "## Version 7.2.8.7\r\n\r\n### Fixed\r\n\r\n- Action Bar: **Display Ultimate Value** no longer turns off the game setting **Ultimate Number**. That game setting is hidden only while **Display Ultimate Percentage** is on. PC.\r\n- Unit Frames: Reload UI no longer errors when Unit Frames is turned off. PC and console.\r\n\r\n### Changes\r\n\r\n- Chat Announcements and Slash Commands: Friend requests, ignore, declining a Looking For Group ready check, guild invites, and sending or deleting guild mail were updated. Pl"
     },
     "m0rmarkers": {
       "version": "v2.2.3",
@@ -324,6 +324,13 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-23T18:05:49.932024+00:00",
-  "updates": []
+  "last_checked": "2026-12-24T00:12:21.023506+00:00",
+  "updates": [
+    {
+      "slug": "luiextended",
+      "old_version": "v7.2.8.6",
+      "new_version": "v7.2.8.7",
+      "repo": "DakJaniels/LuiExtended"
+    }
+  ]
 }
