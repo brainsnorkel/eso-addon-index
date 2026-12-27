@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-27T06:07:26.130719+00:00",
-  "updates": [
-    {
-      "slug": "crutchalerts",
-      "old_version": "ea97ccc",
-      "new_version": "0d0ad0f",
-      "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Break and fix a few more things in CR"
-    }
-  ]
+  "last_checked": "2026-12-27T12:07:00.421382+00:00",
+  "updates": []
 }
