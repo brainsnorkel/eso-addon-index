@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-27T00:13:14.695454+00:00",
+  "generated_at": "2026-12-27T06:07:26.259948+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "ea97ccc",
+        "version": "0d0ad0f",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-17T07:22:45Z",
-        "commit_sha": "ea97ccc8d039f459e3a5fed18192915bedf65b9f",
-        "commit_date": "2026-12-17T07:22:45Z",
-        "commit_message": "Ignore interrupts when target is 0"
+        "published_at": "2026-12-27T04:52:14Z",
+        "commit_sha": "0d0ad0fde87a8f669c481f77efa081e3068dc60a",
+        "commit_date": "2026-12-27T04:52:14Z",
+        "commit_message": "Break and fix a few more things in CR"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "Ignore interrupts when target is 0"
+        "commit_message": "Break and fix a few more things in CR"
       },
-      "last_updated": "2026-12-17T07:22:45Z"
+      "last_updated": "2026-12-27T04:52:14Z"
     },
     {
       "slug": "elmsmarkers",
