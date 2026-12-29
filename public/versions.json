@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-29T06:08:24.360426+00:00",
-  "updates": [
-    {
-      "slug": "crutchalerts",
-      "old_version": "0d0ad0f",
-      "new_version": "aa64dfb",
-      "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "[2.31.0] Adjust CR portal timers, update ACACUC"
-    }
-  ]
+  "last_checked": "2026-12-29T12:07:26.460593+00:00",
+  "updates": []
 }
