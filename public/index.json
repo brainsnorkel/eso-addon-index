@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-30T18:05:48.309513+00:00",
+  "generated_at": "2026-12-31T00:12:46.895419+00:00",
   "addon_count": 43,
   "addons": [
     {
@@ -742,12 +742,12 @@
         ]
       },
       "latest_release": {
-        "version": "aa64dfb",
+        "version": "de07f13",
         "download_url": "https://github.com/Kyzderp/CrutchAlerts/archive/refs/heads/master.zip",
-        "published_at": "2026-12-28T08:41:53Z",
-        "commit_sha": "aa64dfb86f18e3f9f49387031bf6ddb4dd2cfa4e",
-        "commit_date": "2026-12-28T08:41:53Z",
-        "commit_message": "[2.31.0] Adjust CR portal timers, update ACACUC"
+        "published_at": "2026-12-30T20:09:41Z",
+        "commit_sha": "de07f13b38078ac9ff9450fec9fdc4765a32291d",
+        "commit_date": "2026-12-30T20:09:41Z",
+        "commit_message": "Add space before cowardice, add more Zmaja"
       },
       "download_sources": [
         {
@@ -766,9 +766,9 @@
         "version_sort_key": null,
         "is_prerelease": false,
         "release_channel": "branch",
-        "commit_message": "[2.31.0] Adjust CR portal timers, update ACACUC"
+        "commit_message": "Add space before cowardice, add more Zmaja"
       },
-      "last_updated": "2026-12-28T08:41:53Z"
+      "last_updated": "2026-12-30T20:09:41Z"
     },
     {
       "slug": "elmsmarkers",
