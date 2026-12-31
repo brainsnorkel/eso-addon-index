@@ -324,14 +324,6 @@
       "commit_sha": "e3fcb82d193a889adeb0ac3d1395d237cb22d630"
     }
   },
-  "last_checked": "2026-12-31T00:12:46.776862+00:00",
-  "updates": [
-    {
-      "slug": "crutchalerts",
-      "old_version": "aa64dfb",
-      "new_version": "de07f13",
-      "repo": "Kyzderp/CrutchAlerts",
-      "commit_message": "Add space before cowardice, add more Zmaja"
-    }
-  ]
+  "last_checked": "2026-12-31T06:08:18.699099+00:00",
+  "updates": []
 }
